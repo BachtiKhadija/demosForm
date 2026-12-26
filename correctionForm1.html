@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="#" method="get">
+          <fieldset>
+            <legend>Client : </legend>
+           <table cellspacing="20">
+
+            <tr>
+                <td><label for="civilité">Civilité</label></td>
+                <td>
+                    <input type="radio" name="civilité" checked>Mademoiselle   <input type="radio" name="civilité">Madame
+                       <input type="radio" name="civilité">Mr
+                </td>
+            </tr>
+          <tr>
+                <td><label for="nomC">Nom Complet</label></td>
+                <td>
+                    <input type="text" id="nomC" name="nomC" placeholder="saisir votre nom" size="40" required>
+                </td>
+            </tr>
+             <tr>
+                <td><label for="adr">Adress</label></td>
+                <td>
+                    <textarea id="adr" cols="40" rows="3">
+
+                    </textarea> 
+                </td>
+            </tr>
+            <tr>
+                <td><label for="ville">Ville</label></td>
+                <td>
+                    <input type="text" id="ville" name="nomC" list="villes" size="40" required>
+                    <datalist id="villes">
+                        <option value="Agadir"></option>
+                        <option value="Casablanca"></option>
+                        <option value="Rabat"></option>
+                    </datalist>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="pays">Pays</label></td>
+                <td><select name="pays" id="pays" style="width:300px;">
+                     <option value="Maroc">Maroc</option>
+                     <option value="Italie">Italie</option>
+
+                </select></td>
+            </tr>
+            <tr>
+                <td><label for="os">OS</label></td>
+                <td>
+                    <input type="checkbox" name="win" checked>Windows &nbsp;&nbsp;&nbsp;&nbsp;<input type="checkbox" name="Unix">Unix
+                       <input type="checkbox" name="Mac">Mac
+                </td>
+            </tr>
+           <tr>
+                <td><label for="app">Applications</label></td>
+                <td><select name="app" id="app" style="width:300px;" multiple>
+                     <option value="Office">Office</option>
+                     <option value="VSCode">VSCode</option>
+
+                </select></td>
+            </tr>
+        </table>
+
+
+
+
+          </fieldset>
+   
+          <div style="display:flex;justify-content: center;gap:10px; margin-top:10px;">
+            <button  type="submit">Soumettre Formulaire</button>  <button  type="reset">Reset</button>
+          </div>
+
+
+    </form>
+    
+</body>
+</html>
